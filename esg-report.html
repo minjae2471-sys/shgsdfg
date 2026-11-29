@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_tab" name="shell-type"><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@100..900&amp;family=JetBrains+Mono:wght@100..900&amp;family=Space+Grotesk:wght@100..900&amp;display=swap" rel="stylesheet"><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "primary-fixed-dim": "#79db8d", "on-tertiary": "#ffffff", "on-tertiary-fixed-variant": "#005236", "on-primary": "#ffffff", "tertiary-container": "#007f57", "surface-bright": "#fbf9f8", "surface-container": "#efedec", "on-background": "#1b1c1b", "on-error": "#ffffff", "tertiary": "#006443", "tertiary-fixed-dim": "#4edea3", "on-secondary-container": "#34677d", "on-secondary-fixed": "#001f2a", "inverse-primary": "#79db8d", "surface-container-high": "#eae8e7", "secondary-container": "#b2e4fe", "inverse-surface": "#303030", "surface-dim": "#dbdad9", "on-tertiary-fixed": "#002113", "on-secondary": "#ffffff", "secondary-fixed": "#bee9ff", "surface-tint": "#006d30", "on-surface-variant": "#3f493f", "secondary-fixed-dim": "#9ccee6", "primary": "#00652c", "error-container": "#ffdad6", "surface-container-highest": "#e4e2e1", "tertiary-fixed": "#6ffbbe", "secondary": "#31647a", "primary-fixed": "#95f8a7", "surface-variant": "#e4e2e1", "inverse-on-surface": "#f2f0ef", "outline": "#6f7a6e", "on-error-container": "#93000a", "on-tertiary-container": "#ccffe2", "on-primary-fixed-variant": "#005323", "error": "#ba1a1a", "on-primary-fixed": "#00210a", "on-primary-container": "#d3ffd5", "surface": "#fbf9f8", "on-secondary-fixed-variant": "#144c61", "background": "#fbf9f8", "surface-container-lowest": "#ffffff", "primary-container": "#15803d", "outline-variant": "#becabc", "surface-container-low": "#f5f3f2", "on-surface": "#1b1c1b" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "gutter-sm": "0.75rem", "space-xs": "0.25rem", "margin-tablet": "1.5rem", "space-lg": "1.5rem", "gutter": "1rem", "margin": "1rem", "space-md": "1rem", "space-xl": "2rem", "space-sm": "0.5rem" }, "fontFamily": { "headline-lg-mobile": ["Space Grotesk"], "label-code": ["JetBrains Mono"], "metric-display": ["Space Grotesk"], "headline-xl-mobile": ["Space Grotesk"], "body-md": ["Hanken Grotesk"], "label-md": ["Hanken Grotesk"], "label-lg": ["Hanken Grotesk"], "headline-xl": ["Space Grotesk"], "body-lg": ["Hanken Grotesk"], "headline-lg": ["Space Grotesk"], "body-sm": ["Hanken Grotesk"], "headline-sm": ["Space Grotesk"] }, "fontSize": { "headline-lg-mobile": ["22px", {"lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600"}], "label-code": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500"}], "metric-display": ["24px", {"lineHeight": "28px", "letterSpacing": "-0.03em", "fontWeight": "700"}], "headline-xl-mobile": ["28px", {"lineHeight": "34px", "letterSpacing": "-0.02em", "fontWeight": "700"}], "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}], "label-md": ["12px", {"lineHeight": "16px", "fontWeight": "500"}], "label-lg": ["14px", {"lineHeight": "18px", "fontWeight": "600"}], "headline-xl": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700"}], "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}], "headline-lg": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600"}], "body-sm": ["12px", {"lineHeight": "16px", "fontWeight": "400"}], "headline-sm": ["18px", {"lineHeight": "24px", "fontWeight": "600"}] } } } }</script></head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 inset-x-0 z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="WoodLoop Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHPprQUHm5lkVmhqT7Nxnyg0wTzmZdOovMXnS9GQ53mrCPuOB417TUxf8DajT8SnKbICy9a86yOc-jyacyIcLw064fO1IQQUWQ5asy3XigIut1bVLOoCr6QVoeunTWzG1alsZ6bNFv8n64okw096sXA61-kf_0Z4tFQNuATDL2xsOBlwwAICv71PqJUMxCXguzxAatWff71_pB6Zf18tns8rSs92u8HjI3e4wKKRY"><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary leading-tight tracking-tight">WoodLoop</span><span class="font-label-md text-label-md text-on-surface-variant">Esg Report</span></div></div><div class="flex items-center gap-space-xs"><button class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-container transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span></button><div class="w-11 h-11 flex items-center justify-center"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9Gr7Ve8dMYweMNu1j5106kcAIG0NMB2NbOzaiqR9DyHi7sgdckBBa7C3Mj74GWcfXDPQkHPvLhR-nKb5oL0vBWM2JbaQyxlDfQVNZwaCztXDtTl1anjDAQDsDrCxgXKlKsk7YwFzT-h9pt_qwTKpEML7hP9-cyKJQUyKMh50x320P9nfXFLjdmu7k7eo_2YeNKVJ-BkmvhTjBhfsdlzUMkvou_NWhQq3erHugjUU"></div></div></div></header><main class="flex flex-col relative w-full pt-16 pb-24 bg-surface flex-1 px-margin"><div class="flex flex-col w-full pb-8 space-y-space-md">
+<!-- 상단 기업 리포트 헤더 & 공인 인증 배지 -->
+<div class="relative overflow-hidden rounded-xl bg-surface-container-high p-space-md shadow-sm">
+<div class="absolute -right-6 -bottom-6 w-32 h-32 bg-primary/5 rounded-full blur-2xl pointer-events-none"></div>
+<div class="relative z-10 flex flex-col space-y-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container">
+<span class="material-symbols-outlined text-[14px]">verified</span>
+<span class="font-label-code text-label-code font-bold">VERIFIED 2025</span>
+</div>
+<span class="font-label-code text-label-code text-on-surface-variant">기준일: 2025.10.31</span>
+</div>
+<div class="pt-1">
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[18px]">factory</span>
+<span class="font-label-md text-label-md font-bold tracking-tight">창원 제1복합단지</span>
+</div>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface leading-snug font-bold">
+          (주)한국중공업 창원사업장
+        </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant font-medium mt-0.5">
+          2025년 누적 자원순환 ESG 성과 보고서
+        </p>
+</div>
+<div class="mt-2.5 p-2 rounded-lg bg-surface-container-lowest flex items-center gap-2 shadow-sm">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0" style="font-variation-settings: 'FILL' 1;">eco</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-tight">
+<span class="font-bold text-primary">환경부 공인</span> Scope 3 온실가스 감축 환산 기준 적용
+        </p>
+</div>
+</div>
+</div>
+<!-- 핵심 성과 지표 4분할 KPI 카드 그리드 -->
+<div class="grid grid-cols-2 gap-space-sm">
+<!-- 1. 비용 절감액 -->
+<div class="relative flex flex-col justify-between p-space-md rounded-xl bg-surface-container-lowest shadow-sm overflow-hidden">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant">비용 절감액</span>
+<div class="w-8 h-8 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">payments</span>
+</div>
+</div>
+<div class="my-2">
+<div class="flex items-baseline gap-0.5">
+<span class="font-metric-display text-metric-display text-primary leading-none tracking-tight">2,840</span>
+<span class="font-headline-sm text-headline-sm text-primary font-bold">만 원</span>
+</div>
+<div class="inline-flex items-center gap-0.5 mt-1 px-1.5 py-0.5 rounded bg-surface-container text-secondary font-label-code text-label-code font-bold">
+<span class="material-symbols-outlined text-[12px]">trending_up</span>
+<span>+38.2% vs 전년</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 leading-tight">
+        기존 폐목재 위탁 처리비(t당 12만원) 절감 및 선별 매각 순수익
+      </p>
+</div>
+<!-- 2. 구매 대체 효과 -->
+<div class="relative flex flex-col justify-between p-space-md rounded-xl bg-surface-container-lowest shadow-sm overflow-hidden">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant">구매 대체 효과</span>
+<div class="w-8 h-8 rounded-full bg-primary-container text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">pallet</span>
+</div>
+</div>
+<div class="my-2">
+<div class="flex items-baseline gap-0.5">
+<span class="font-metric-display text-metric-display text-on-surface leading-none tracking-tight">4,200</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">개</span>
+</div>
+<div class="inline-flex items-center gap-0.5 mt-1 px-1.5 py-0.5 rounded bg-tertiary-container text-on-tertiary font-label-code text-label-code font-bold">
+<span>신품 대비 62% 절감</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 leading-tight">
+        신품 파렛트 조달을 우수 선별 재활용품으로 직대체 완료
+      </p>
+</div>
+<!-- 3. 탄소 감축량 (CO2e) -->
+<div class="relative flex flex-col justify-between p-space-md rounded-xl bg-surface-container-lowest shadow-sm overflow-hidden">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant">탄소 감축량</span>
+<div class="w-8 h-8 rounded-full bg-tertiary-container text-on-tertiary flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">cloud_done</span>
+</div>
+</div>
+<div class="my-2">
+<div class="flex items-baseline gap-0.5">
+<span class="font-metric-display text-metric-display text-tertiary leading-none tracking-tight">89.6</span>
+<span class="font-headline-sm text-headline-sm text-tertiary font-bold">tCO₂e</span>
+</div>
+<div class="flex items-center gap-1 mt-1 text-primary">
+<span class="material-symbols-outlined text-[14px]">forest</span>
+<span class="font-label-code text-label-code font-bold">소나무 13,500그루</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 leading-tight">
+        소각 방지 및 원형 순환 활용을 통한 환산 수치
+      </p>
+</div>
+<!-- 4. 자원순환율 -->
+<div class="relative flex flex-col justify-between p-space-md rounded-xl bg-surface-container-lowest shadow-sm overflow-hidden">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant">자원순환율</span>
+<div class="w-8 h-8 rounded-full bg-primary-fixed-dim text-on-primary-fixed-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">autorenew</span>
+</div>
+</div>
+<div class="my-2">
+<div class="flex items-baseline gap-0.5">
+<span class="font-metric-display text-metric-display text-primary leading-none tracking-tight">96.4</span>
+<span class="font-headline-sm text-headline-sm text-primary font-bold">%</span>
+</div>
+<div class="w-full bg-surface-container rounded-full h-1.5 mt-2 overflow-hidden flex">
+<div class="bg-primary h-full" style="width: 84%"></div>
+<div class="bg-secondary-container h-full" style="width: 12.4%"></div>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 leading-tight">
+        원형재사용 84% + 경정비 재이용 12.4% 달성
+      </p>
+</div>
+</div>
+<!-- 현장 재활용 및 실사 검증 시각 자료 -->
+<div class="relative rounded-xl overflow-hidden shadow-sm bg-surface-container-lowest p-space-md">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[20px]">inventory_2</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">선별 회수 현황 모니터링</h3>
+</div>
+<span class="font-label-code text-label-code text-primary font-bold px-2 py-0.5 rounded-full bg-surface-container">정밀도 99.2%</span>
+</div>
+<div class="grid grid-cols-2 gap-space-sm">
+<div class="relative rounded-lg overflow-hidden h-28 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Industrial warehouse yard with stacked high-grade certified wooden pallets ready for recycling and inspection, crisp natural morning daylight, clear organized logistics background, realistic industrial documentary photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2s5B48FHpH3cBYDOlRLKq7sHuy2jfTNnVLOTVFThaL6luEboRwyDohltB6Y1rwnUeFXyQ9X09ZUnk8pZvRmI3rzcDDr2QYLIpuBEqOVZghDA55w-bF2jGLBtAElnoe-l2SdvaoIeBYpBrX-K5vdzmqSC_YT1Vow_jGTUzsrPPzMswQb43ZKoMBeSNMFOMD5NDadW6LIYhWDgipZIRuT5vUhDkLzGiYfwK21VgDsA">
+<div class="absolute bottom-1.5 left-1.5 px-2 py-0.5 rounded bg-surface/90 backdrop-blur-md">
+<span class="font-label-code text-label-code font-bold text-on-surface">A등급 규격목</span>
+</div>
+</div>
+<div class="relative rounded-lg overflow-hidden h-28 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Heavy duty certified platform scale weighbridge at wood recovery center showing automated digital weight telemetry, eco-industrial machinery, professional industrial verification setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8TVxFIUkB3AEs31xrYfapb_eAUW5NgFUJbo-mp_gZbyYns1ZW2S0MvzIzOBAXOvA6cZ2DtgcmqJxf3V-lbAfv6duegraL91twDUXir7HeP-ON8PwnIbKCzzd-eCQbajsj7nyIuAGVGoo_ieedGk9DogNCpTbUKh9hcrYmmt-n5cKg6NhErzGSd6q29sMZN4CL8UJRL8Ta3TyIpcC_C-QYCX3gaLysWDIdPSM0P4k">
+<div class="absolute bottom-1.5 left-1.5 px-2 py-0.5 rounded bg-surface/90 backdrop-blur-md">
+<span class="font-label-code text-label-code font-bold text-on-surface">자동 계량 검증</span>
+</div>
+</div>
+</div>
+</div>
+<!-- 월별 탄소 감축 및 비용 절감 추이 인터랙티브 차트 카드 -->
+<div class="rounded-xl bg-surface-container-lowest p-space-md shadow-sm">
+<div class="flex flex-col space-y-space-xs">
+<div class="flex items-center justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">월별 ESG 기여 및 절감 추이</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">2025년 상반기·하반기 성과 궤적</p>
+</div>
+<div class="flex items-center gap-1 bg-surface-container p-1 rounded-lg">
+<button class="px-2.5 py-1 rounded font-label-md text-label-md font-bold bg-surface-container-lowest text-primary shadow-xs transition-all" id="btn-metric-cost">비용</button>
+<button class="px-2.5 py-1 rounded font-label-md text-label-md font-medium text-on-surface-variant transition-all" id="btn-metric-co2">CO₂</button>
+</div>
+</div>
+<!-- 인터랙티브 요약 툴팁 박스 -->
+<div class="p-2.5 rounded-lg bg-surface-container-low flex items-center justify-between transition-all" id="chart-focus-box">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">insights</span>
+<span class="font-label-md text-label-md font-bold text-on-surface" id="chart-focus-month">10월 성과</span>
+</div>
+<div class="flex items-center gap-3">
+<div class="flex items-baseline gap-1">
+<span class="font-body-sm text-body-sm text-on-surface-variant">절감액</span>
+<span class="font-label-code text-label-code font-bold text-primary" id="chart-focus-val1">342만 원</span>
+</div>
+<div class="flex items-baseline gap-1">
+<span class="font-body-sm text-body-sm text-on-surface-variant">감축</span>
+<span class="font-label-code text-label-code font-bold text-secondary" id="chart-focus-val2">10.8 t</span>
+</div>
+</div>
+</div>
+<!-- 모바일 최적화 SVG 바 & 라인 혼합 차트 -->
+<div class="pt-3 pb-1 w-full">
+<svg class="w-full h-36 overflow-visible select-none" id="esg-trend-chart" viewBox="0 0 320 130">
+<!-- 가로 가이드라인 -->
+<line class="text-surface-container" stroke="currentColor" stroke-dasharray="3,3" stroke-width="1" x1="10" x2="310" y1="20" y2="20"></line>
+<line class="text-surface-container" stroke="currentColor" stroke-dasharray="3,3" stroke-width="1" x1="10" x2="310" y1="55" y2="55"></line>
+<line class="text-surface-container" stroke="currentColor" stroke-dasharray="3,3" stroke-width="1" x1="10" x2="310" y1="90" y2="90"></line>
+<!-- 데이터 바 (5월 ~ 10월) -->
+<!-- 5월 -->
+<g class="chart-bar-group cursor-pointer" data-co2="6.5 t" data-cost="210만 원" data-month="5월">
+<rect class="fill-surface-container hover:fill-secondary-container transition-colors" height="42" rx="4" width="24" x="22" y="58"></rect>
+<text class="fill-on-surface-variant font-label-code text-[11px]" text-anchor="middle" x="34" y="115">5월</text>
+</g>
+<!-- 6월 -->
+<g class="chart-bar-group cursor-pointer" data-co2="7.8 t" data-cost="245만 원" data-month="6월">
+<rect class="fill-surface-container hover:fill-secondary-container transition-colors" height="50" rx="4" width="24" x="72" y="50"></rect>
+<text class="fill-on-surface-variant font-label-code text-[11px]" text-anchor="middle" x="84" y="115">6월</text>
+</g>
+<!-- 7월 -->
+<g class="chart-bar-group cursor-pointer" data-co2="8.4 t" data-cost="268만 원" data-month="7월">
+<rect class="fill-surface-container hover:fill-secondary-container transition-colors" height="56" rx="4" width="24" x="122" y="44"></rect>
+<text class="fill-on-surface-variant font-label-code text-[11px]" text-anchor="middle" x="134" y="115">7월</text>
+</g>
+<!-- 8월 -->
+<g class="chart-bar-group cursor-pointer" data-co2="9.2 t" data-cost="295만 원" data-month="8월">
+<rect class="fill-surface-container hover:fill-secondary-container transition-colors" height="62" rx="4" width="24" x="172" y="38"></rect>
+<text class="fill-on-surface-variant font-label-code text-[11px]" text-anchor="middle" x="184" y="115">8월</text>
+</g>
+<!-- 9월 -->
+<g class="chart-bar-group cursor-pointer" data-co2="9.9 t" data-cost="315만 원" data-month="9월">
+<rect class="fill-surface-container hover:fill-secondary-container transition-colors" height="68" rx="4" width="24" x="222" y="32"></rect>
+<text class="fill-on-surface-variant font-label-code text-[11px]" text-anchor="middle" x="234" y="115">9월</text>
+</g>
+<!-- 10월 (활성화 하이라이트) -->
+<g class="chart-bar-group cursor-pointer" data-co2="10.8 t" data-cost="342만 원" data-month="10월">
+<rect class="fill-primary transition-colors" height="76" rx="4" width="24" x="272" y="24"></rect>
+<text class="fill-primary font-label-code text-[11px] font-bold" text-anchor="middle" x="284" y="115">10월</text>
+</g>
+<!-- 궤적 라인 -->
+<polyline class="text-secondary" fill="none" points="34,70 84,62 134,54 184,46 234,40 284,30" stroke="currentColor" stroke-linecap="round" stroke-width="2.5"></polyline>
+<!-- 궤적 노드 -->
+<circle class="fill-surface-container-lowest stroke-secondary" cx="34" cy="70" r="3" stroke-width="2"></circle>
+<circle class="fill-surface-container-lowest stroke-secondary" cx="84" cy="62" r="3" stroke-width="2"></circle>
+<circle class="fill-surface-container-lowest stroke-secondary" cx="134" cy="54" r="3" stroke-width="2"></circle>
+<circle class="fill-surface-container-lowest stroke-secondary" cx="184" cy="46" r="3" stroke-width="2"></circle>
+<circle class="fill-surface-container-lowest stroke-secondary" cx="234" cy="40" r="3" stroke-width="2"></circle>
+<circle class="fill-primary-fixed-dim stroke-primary" cx="284" cy="30" r="4.5" stroke-width="2"></circle>
+</svg>
+</div>
+<div class="flex items-center justify-center gap-4 pt-1 font-label-code text-label-code">
+<div class="flex items-center gap-1.5">
+<div class="w-3 h-3 rounded bg-primary"></div>
+<span class="text-on-surface-variant">비용 절감액 (만원)</span>
+</div>
+<div class="flex items-center gap-1.5">
+<div class="w-3 h-1 bg-secondary rounded-full"></div>
+<span class="text-on-surface-variant">탄소 감축량 (tCO₂e)</span>
+</div>
+</div>
+</div>
+</div>
+<!-- 보고서 세부 검증표 & 투명성 스펙 -->
+<div class="rounded-xl bg-surface-container p-space-md space-y-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-on-surface">공인 회계 감축 내역</span>
+<span class="font-label-code text-label-code text-secondary font-bold">GRI 301/306 기준</span>
+</div>
+<div class="space-y-2">
+<div class="p-2.5 rounded-lg bg-surface-container-lowest flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface">폐목재 단순 파쇄 대비 감축</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">원형 파렛트 검수 4,200EA</span>
+</div>
+<div class="text-right">
+<span class="font-label-code text-label-code font-bold text-primary">-58.8 tCO₂e</span>
+<div class="font-body-sm text-body-sm text-on-surface-variant">720 MT 전환</div>
+</div>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container-lowest flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface">경미 파손 부재 업사이클링</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">덧목 교체 및 선별 수리 완료</span>
+</div>
+<div class="text-right">
+<span class="font-label-code text-label-code font-bold text-primary">-30.8 tCO₂e</span>
+<div class="font-body-sm text-body-sm text-on-surface-variant">375 MT 복원</div>
+</div>
+</div>
+</div>
+</div>
+<!-- ESG 공식 인증서 발급 & 배출권/감축 실적 보고용 제어 영역 -->
+<div class="rounded-xl bg-surface-container-lowest p-space-md shadow-sm space-y-space-md">
+<div class="flex items-center gap-2">
+<div class="w-9 h-9 rounded-lg bg-primary-container text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">badge</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">공식 실적 증빙 &amp; 공급망 제출</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">공인 전자서명 암호화 해시 포함</p>
+</div>
+</div>
+<div class="p-3 rounded-lg bg-surface-container flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-code text-label-code text-on-surface font-bold">CERT-2025-WL-KR8849</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">한국화학융합시험연구원(KTR) 연계</span>
+</div>
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[16px]">lock</span>
+<span class="font-label-code text-label-code font-bold">무결성 검증</span>
+</div>
+</div>
+<!-- 액션 버튼 2종: GRI 공식 PDF 다운로드 & 공급망 공유 -->
+<div class="flex flex-col space-y-2">
+<!-- 1. PDF 다운로드 버튼 -->
+<button class="w-full h-13 py-3 px-space-md rounded-xl bg-primary text-on-primary flex items-center justify-center gap-2 active:scale-[0.98] transition-all shadow-sm font-label-lg text-label-lg" id="btn-download-pdf" type="button">
+<span class="material-symbols-outlined text-[20px]">picture_as_pdf</span>
+<span>지속가능경영보고서(GRI) 제출용 PDF</span>
+</button>
+<!-- 2. 파트너사 공급망 즉시 공유 버튼 -->
+<button class="w-full h-12 py-2.5 px-space-md rounded-xl bg-surface-container text-secondary flex items-center justify-center gap-2 active:scale-[0.98] transition-all font-label-lg text-label-lg hover:bg-secondary-container/40" id="btn-share-supplychain" type="button">
+<span class="material-symbols-outlined text-[20px]">share_location</span>
+<span>파트너 협력사 ESG 평가 증빙 즉시 공유</span>
+</button>
+</div>
+<!-- 가벼운 안내 푸터 -->
+<div class="pt-1 flex items-center justify-center gap-1.5 text-on-surface-variant">
+<span class="material-symbols-outlined text-[14px]">shield</span>
+<span class="font-label-md text-label-md">본 데이터는 국가 자원순환정보시스템(Allbaro)과 자동 동기화됩니다.</span>
+</div>
+</div>
+<!-- 토스트 알림 컴포넌트 -->
+<div class="fixed bottom-20 left-4 right-4 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none" id="toast-message">
+<div class="mx-auto max-w-sm rounded-xl bg-on-background text-inverse-on-surface p-3.5 shadow-xl flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-fixed text-[22px]" id="toast-icon">check_circle</span>
+<span class="font-body-md text-body-md font-medium" id="toast-text">인증서 PDF가 암호화되어 생성되었습니다.</span>
+</div>
+</div>
+</div>
+<script>
+  (function initEsgReportInteractions() {
+    // 1. 월별 차트 인터랙티브 바 탭 반응
+    const barGroups = document.querySelectorAll('.chart-bar-group');
+    const focusMonth = document.getElementById('chart-focus-month');
+    const focusVal1 = document.getElementById('chart-focus-val1');
+    const focusVal2 = document.getElementById('chart-focus-val2');
+
+    barGroups.forEach(group => {
+      group.addEventListener('click', () => {
+        const month = group.getAttribute('data-month');
+        const cost = group.getAttribute('data-cost');
+        const co2 = group.getAttribute('data-co2');
+
+        if (focusMonth) focusMonth.textContent = month + ' 성과';
+        if (focusVal1) focusVal1.textContent = cost;
+        if (focusVal2) focusVal2.textContent = co2;
+
+        // 바 스타일 업데이트
+        barGroups.forEach(g => {
+          const rect = g.querySelector('rect');
+          const txt = g.querySelector('text');
+          if (rect) {
+            rect.classList.remove('fill-primary');
+            rect.classList.add('fill-surface-container');
+          }
+          if (txt) {
+            txt.classList.remove('fill-primary', 'font-bold');
+            txt.classList.add('fill-on-surface-variant');
+          }
+        });
+
+        const activeRect = group.querySelector('rect');
+        const activeTxt = group.querySelector('text');
+        if (activeRect) {
+          activeRect.classList.remove('fill-surface-container');
+          activeRect.classList.add('fill-primary');
+        }
+        if (activeTxt) {
+          activeTxt.classList.remove('fill-on-surface-variant');
+          activeTxt.classList.add('fill-primary', 'font-bold');
+        }
+      });
+    });
+
+    // 2. 토스트 피드백 함수
+    const toast = document.getElementById('toast-message');
+    const toastText = document.getElementById('toast-text');
+    const toastIcon = document.getElementById('toast-icon');
+    let toastTimeout;
+
+    function showToast(message, icon = 'check_circle') {
+      if (!toast) return;
+      if (toastTimeout) clearTimeout(toastTimeout);
+
+      if (toastText) toastText.textContent = message;
+      if (toastIcon) toastIcon.textContent = icon;
+
+      toast.classList.remove('translate-y-24', 'opacity-0');
+      toast.classList.add('translate-y-0', 'opacity-100');
+
+      toastTimeout = setTimeout(() => {
+        toast.classList.remove('translate-y-0', 'opacity-100');
+        toast.classList.add('translate-y-24', 'opacity-0');
+      }, 2600);
+    }
+
+    // 3. GRI PDF 다운로드 시뮬레이션
+    const btnDownload = document.getElementById('btn-download-pdf');
+    if (btnDownload) {
+      btnDownload.addEventListener('click', () => {
+        showToast('한국중공업_2025_ESG성과보고서(GRI).pdf 발급 완료', 'download_done');
+      });
+    }
+
+    // 4. 공급망 평가 증빙 공유 시뮬레이션
+    const btnShare = document.getElementById('btn-share-supplychain');
+    if (btnShare) {
+      btnShare.addEventListener('click', () => {
+        showToast('협력사 ESG 포털로 검증 증빙 링크가 안전하게 공유되었습니다.', 'send');
+      });
+    }
+
+    // 5. 차트 토글 탭
+    const btnCost = document.getElementById('btn-metric-cost');
+    const btnCo2 = document.getElementById('btn-metric-co2');
+
+    if (btnCost && btnCo2) {
+      btnCost.addEventListener('click', () => {
+        btnCost.className = 'px-2.5 py-1 rounded font-label-md text-label-md font-bold bg-surface-container-lowest text-primary shadow-xs transition-all';
+        btnCo2.className = 'px-2.5 py-1 rounded font-label-md text-label-md font-medium text-on-surface-variant transition-all';
+      });
+
+      btnCo2.addEventListener('click', () => {
+        btnCo2.className = 'px-2.5 py-1 rounded font-label-md text-label-md font-bold bg-surface-container-lowest text-secondary shadow-xs transition-all';
+        btnCost.className = 'px-2.5 py-1 rounded font-label-md text-label-md font-medium text-on-surface-variant transition-all';
+      });
+    }
+  })();
+</script></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(0,0,0,0.05)]" data-active-classes="text-primary font-bold"><div class="flex justify-around items-center h-16 px-space-xs"><a class="flex flex-col items-center justify-center flex-1 h-14 text-on-surface-variant hover:text-on-surface transition-all gap-0.5" data-path="waste-register" href="index.html"><span class="material-symbols-outlined text-[22px]">add_circle</span><span class="font-label-md text-label-md leading-none">배출 등록</span></a><a class="flex flex-col items-center justify-center flex-1 h-14 text-on-surface-variant hover:text-on-surface transition-all gap-0.5" data-path="ai-matching" href="ai-matching.html"><span class="material-symbols-outlined text-[22px]">hub</span><span class="font-label-md text-label-md leading-none">AI 매칭</span></a><a class="flex flex-col items-center justify-center flex-1 h-14 text-on-surface-variant hover:text-on-surface transition-all gap-0.5" data-path="contracts-deals" href="contracts-deals.html"><span class="material-symbols-outlined text-[22px]">handshake</span><span class="font-label-md text-label-md leading-none">계약·거래</span></a><a aria-current="page" class="flex flex-col items-center justify-center flex-1 h-14 transition-all gap-0.5 text-primary font-bold" data-path="esg-report" href="esg-report.html"><span class="material-symbols-outlined text-[22px]">eco</span><span class="font-label-md text-label-md leading-none">ESG 성과</span></a></div></nav></body></html>

@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_tab" name="shell-type"><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@100..900&amp;family=JetBrains+Mono:wght@100..900&amp;family=Space+Grotesk:wght@100..900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "primary-fixed-dim": "#79db8d", "on-tertiary": "#ffffff", "on-tertiary-fixed-variant": "#005236", "on-primary": "#ffffff", "tertiary-container": "#007f57", "surface-bright": "#fbf9f8", "surface-container": "#efedec", "on-background": "#1b1c1b", "on-error": "#ffffff", "tertiary": "#006443", "tertiary-fixed-dim": "#4edea3", "on-secondary-container": "#34677d", "on-secondary-fixed": "#001f2a", "inverse-primary": "#79db8d", "surface-container-high": "#eae8e7", "secondary-container": "#b2e4fe", "inverse-surface": "#303030", "surface-dim": "#dbdad9", "on-tertiary-fixed": "#002113", "on-secondary": "#ffffff", "secondary-fixed": "#bee9ff", "surface-tint": "#006d30", "on-surface-variant": "#3f493f", "secondary-fixed-dim": "#9ccee6", "primary": "#00652c", "error-container": "#ffdad6", "surface-container-highest": "#e4e2e1", "tertiary-fixed": "#6ffbbe", "secondary": "#31647a", "primary-fixed": "#95f8a7", "surface-variant": "#e4e2e1", "inverse-on-surface": "#f2f0ef", "outline": "#6f7a6e", "on-error-container": "#93000a", "on-tertiary-container": "#ccffe2", "on-primary-fixed-variant": "#005323", "error": "#ba1a1a", "on-primary-fixed": "#00210a", "on-primary-container": "#d3ffd5", "surface": "#fbf9f8", "on-secondary-fixed-variant": "#144c61", "background": "#fbf9f8", "surface-container-lowest": "#ffffff", "primary-container": "#15803d", "outline-variant": "#becabc", "surface-container-low": "#f5f3f2", "on-surface": "#1b1c1b" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "gutter-sm": "0.75rem", "space-xs": "0.25rem", "margin-tablet": "1.5rem", "space-lg": "1.5rem", "gutter": "1rem", "margin": "1rem", "space-md": "1rem", "space-xl": "2rem", "space-sm": "0.5rem" }, "fontFamily": { "headline-lg-mobile": ["Space Grotesk"], "label-code": ["JetBrains Mono"], "metric-display": ["Space Grotesk"], "headline-xl-mobile": ["Space Grotesk"], "body-md": ["Hanken Grotesk"], "label-md": ["Hanken Grotesk"], "label-lg": ["Hanken Grotesk"], "headline-xl": ["Space Grotesk"], "body-lg": ["Hanken Grotesk"], "headline-lg": ["Space Grotesk"], "body-sm": ["Hanken Grotesk"], "headline-sm": ["Space Grotesk"] }, "fontSize": { "headline-lg-mobile": ["22px", {"lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600"}], "label-code": ["12px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500"}], "metric-display": ["24px", {"lineHeight": "28px", "letterSpacing": "-0.03em", "fontWeight": "700"}], "headline-xl-mobile": ["28px", {"lineHeight": "34px", "letterSpacing": "-0.02em", "fontWeight": "700"}], "body-md": ["14px", {"lineHeight": "20px", "fontWeight": "400"}], "label-md": ["12px", {"lineHeight": "16px", "fontWeight": "500"}], "label-lg": ["14px", {"lineHeight": "18px", "fontWeight": "600"}], "headline-xl": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700"}], "body-lg": ["16px", {"lineHeight": "24px", "fontWeight": "400"}], "headline-lg": ["28px", {"lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600"}], "body-sm": ["12px", {"lineHeight": "16px", "fontWeight": "400"}], "headline-sm": ["18px", {"lineHeight": "24px", "fontWeight": "600"}] } } } }</script><style>body{min-height:max(884px,100dvh);}</style></head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 inset-x-0 z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-16 px-margin flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="WoodLoop Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHPprQUHm5lkVmhqT7Nxnyg0wTzmZdOovMXnS9GQ53mrCPuOB417TUxf8DajT8SnKbICy9a86yOc-jyacyIcLw064fO1IQQUWQ5asy3XigIut1bVLOoCr6QVoeunTWzG1alsZ6bNFv8n64okw096sXA61-kf_0Z4tFQNuATDL2xsOBlwwAICv71PqJUMxCXguzxAatWff71_pB6Zf18tns8rSs92u8HjI3e4wKKRY"><div class="flex flex-col"><div class="flex items-center gap-1.5"><span class="font-headline-sm text-headline-sm text-primary leading-tight tracking-tight">WoodLoop</span><span class="px-1.5 py-0.5 rounded text-[10px] font-bold font-label-code bg-secondary-container text-on-secondary-container tracking-wider uppercase">Buyer/Recycle</span></div><span class="font-label-md text-label-md text-on-surface-variant truncate max-w-[130px]">수요 탐색 및 발주</span></div></div><div class="flex items-center gap-space-xs"><button aria-label="모드 전환" class="h-9 px-2.5 flex items-center gap-1 rounded-full bg-surface-container hover:bg-surface-container-high transition-colors text-secondary" title="배출처/수요사 모드 전환" type="button"><span class="material-symbols-outlined text-[18px]">swap_horiz</span><span class="font-label-code text-[11px] font-semibold">수요모드</span></button><button aria-label="알림" class="w-10 h-10 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-container transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span></button><div class="w-9 h-9 flex items-center justify-center"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-1 ring-outline-variant" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9Gr7Ve8dMYweMNu1j5106kcAIG0NMB2NbOzaiqR9DyHi7sgdckBBa7C3Mj74GWcfXDPQkHPvLhR-nKb5oL0vBWM2JbaQyxlDfQVNZwaCztXDtTl1anjDAQDsDrCxgXKlKsk7YwFzT-h9pt_qwTKpEML7hP9-cyKJQUyKMh50x320P9nfXFLjdmu7k7eo_2YeNKVJ-BkmvhTjBhfsdlzUMkvou_NWhQq3erHugjUU"></div></div></div></header><main class="flex flex-col relative w-full pt-16 pb-24 bg-surface flex-1 px-margin"><div class="flex flex-col w-full pb-6 space-y-4">
+<!-- 1. 최상단 수요기업 모드 헤더 & 퀵 요약 카드 -->
+<section class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-primary animate-pulse"></span>
+<span class="font-label-code text-label-code text-secondary font-bold">(주)창원정밀물류</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-code text-[11px] font-semibold">수요·인수 전용</span>
+</div>
+<button class="flex items-center gap-1 text-primary hover:text-primary-container transition-colors font-label-md text-label-md" type="button">
+<span class="material-symbols-outlined text-[16px]">tune</span>
+<span>수요 조건</span>
+</button>
+</div>
+<!-- 현재 필요 수요 칩 / 조건 배너 -->
+<div class="bg-surface-container-low rounded-lg p-3 flex flex-col gap-2">
+<div class="flex items-start justify-between gap-2">
+<div class="flex items-center gap-1.5 flex-wrap">
+<span class="px-2 py-0.5 bg-primary-container text-on-primary font-label-code text-[11px] rounded font-bold">목표 규격</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">T11형 (1100×1100)</span>
+<span class="font-label-code text-label-code text-on-surface-variant font-semibold">500개 확보 목표</span>
+</div>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest text-on-surface-variant font-label-code text-[11px]">개당 ≤ 3,300원</span>
+</div>
+<!-- 진행 프로그레스 바 -->
+<div class="space-y-1">
+<div class="flex justify-between items-center font-label-code text-[11px] text-on-surface-variant">
+<span>확보 현황 0 / 500개 (0%)</span>
+<span class="text-primary font-bold">인근 즉시 가용 1,420개</span>
+</div>
+<div class="w-full h-2 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full transition-all duration-500" style="width: 28%;"></div>
+</div>
+</div>
+</div>
+<!-- 인근 물량 현황 위젯 -->
+<div class="flex items-center justify-between px-1 text-on-surface-variant">
+<div class="flex items-center gap-1.5 font-label-md text-label-md">
+<span class="material-symbols-outlined text-primary text-[18px]">near_me</span>
+<span>창원산단 반경 <strong class="text-on-surface font-headline-sm text-[13px]">20km</strong> 내 공급 가능</span>
+</div>
+<span class="font-metric-display text-[15px] font-bold text-primary">1,420개 <span class="font-label-md text-label-md text-on-surface-variant font-normal">(4개 배출처)</span></span>
+</div>
+</section>
+<!-- 2. 스마트 실시간 필터 & 검색 바 -->
+<section class="space-y-2.5">
+<!-- 품목 탭 (가로 스크롤 가능) -->
+<div class="flex items-center gap-1.5 overflow-x-auto pb-1 -mx-margin px-margin">
+<button class="shrink-0 px-3.5 py-2 rounded-full bg-primary text-on-primary font-label-lg text-label-lg shadow-sm flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px]">pallet</span>
+<span>목재 파렛트 (T11/T12)</span>
+</button>
+<button class="shrink-0 px-3.5 py-2 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container font-label-lg text-label-lg transition-colors" type="button">
+        목상자
+      </button>
+<button class="shrink-0 px-3.5 py-2 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container font-label-lg text-label-lg transition-colors" type="button">
+        원목·각재
+      </button>
+<button class="shrink-0 px-3.5 py-2 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container font-label-lg text-label-lg transition-colors" type="button">
+        우드칩·파쇄용
+      </button>
+</div>
+<!-- 상태 등급 필터 & 정렬 태그 바 -->
+<div class="flex items-center justify-between gap-2 pt-0.5">
+<div class="flex items-center gap-1 overflow-x-auto">
+<button class="px-2.5 py-1 rounded-md text-label-md font-label-md bg-surface-container text-on-surface-variant" type="button">전체</button>
+<button class="px-2.5 py-1 rounded-md text-label-md font-label-md bg-tertiary-container text-on-tertiary font-bold flex items-center gap-1" type="button">
+<span class="w-1.5 h-1.5 rounded-full bg-on-tertiary"></span>
+<span>A등급 원형 양호</span>
+</button>
+<button class="px-2.5 py-1 rounded-md text-label-md font-label-md bg-surface-container-low text-on-surface-variant" type="button">B등급 경미수리</button>
+</div>
+<div class="flex items-center gap-1 shrink-0">
+<button class="flex items-center gap-1 px-2.5 py-1 rounded-md bg-surface-container-high text-on-surface font-label-code text-label-code" type="button">
+<span class="material-symbols-outlined text-[14px]">sort</span>
+<span>최단거리순</span>
+</button>
+<span class="px-2 py-1 rounded-md bg-secondary-container text-on-secondary-container font-label-code text-[11px] font-semibold">15km 이내</span>
+</div>
+</div>
+</section>
+<!-- 3. 실시간 배출 공급 물량 리스트 (수요기업 맞춤 카드) -->
+<section class="space-y-3.5">
+<div class="flex items-center justify-between px-0.5">
+<h2 class="font-headline-sm text-headline-sm text-on-surface flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[20px]">bolt</span>
+<span>수요 최적 AI 매칭 딜</span>
+</h2>
+<span class="font-label-code text-label-code text-secondary font-semibold">실시간 3건 추천</span>
+</div>
+<!-- [추천 1위 베스트 딜 카드] -->
+<article class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm space-y-3 relative overflow-hidden">
+<!-- 상단 하이라이트 리본 -->
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="px-2 py-0.5 rounded-full bg-primary-container text-on-primary font-label-code text-[11px] font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">workspace_premium</span>
+<span>AI 적합도 99% 1위</span>
+</span>
+<span class="font-label-code text-label-code text-secondary">LOT-CW25-089</span>
+</div>
+<div class="flex items-center gap-1 text-primary font-label-code text-label-code font-bold">
+<span class="material-symbols-outlined text-[16px]">navigation</span>
+<span>4.2 km (내 사업장 인접)</span>
+</div>
+</div>
+<!-- 배출처 & 물품 헤더 -->
+<div>
+<div class="flex items-center justify-between">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">(주)한국중공업 창원1공장</h3>
+<span class="px-2 py-0.5 rounded-full bg-primary/10 text-primary font-label-code text-[11px] font-bold">A등급 원형 98%</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">표준 목재 파렛트 T11 (1100×1100×144mm)</p>
+</div>
+<!-- 2x2 코어 텔레메트리 매트릭스 -->
+<div class="grid grid-cols-2 gap-2 bg-surface-container-low p-2.5 rounded-lg">
+<div class="space-y-0.5">
+<span class="font-label-code text-[11px] text-on-surface-variant">공급 가능 수량</span>
+<p class="font-metric-display text-[17px] font-bold text-on-surface">350개 <span class="font-label-code text-label-code font-normal text-on-surface-variant">(7.35 MT)</span></p>
+</div>
+<div class="space-y-0.5">
+<span class="font-label-code text-[11px] text-on-surface-variant">배출사 희망 단가</span>
+<p class="font-metric-display text-[17px] font-bold text-primary">2,500원 <span class="font-label-code text-label-code font-normal text-on-surface-variant">/ 개</span></p>
+</div>
+<div class="space-y-0.5">
+<span class="font-label-code text-[11px] text-on-surface-variant">신품 대비 절감률</span>
+<p class="font-label-lg text-label-lg font-bold text-tertiary">73% 절감 <span class="font-body-sm text-body-sm font-normal text-on-surface-variant">(신품 9,500원)</span></p>
+</div>
+<div class="space-y-0.5">
+<span class="font-label-code text-[11px] text-on-surface-variant">상차 및 인수 가능일</span>
+<p class="font-label-code text-[12px] font-semibold text-on-surface">04.15(화) 10:00 즉시</p>
+</div>
+</div>
+<!-- AI 진단 포인트 -->
+<div class="flex flex-col gap-1.5 bg-surface-container-high/60 rounded-lg p-2.5">
+<div class="flex items-center gap-1.5 font-label-md text-label-md text-on-surface">
+<span class="material-symbols-outlined text-primary text-[16px]">check_circle</span>
+<span>물류 왕복 동선 최적화구간 (추가 운송비 회당 약 3.8만원 절감)</span>
+</div>
+<div class="flex items-center gap-1.5 font-label-md text-label-md text-on-surface-variant">
+<span class="material-symbols-outlined text-tertiary text-[16px]">verified</span>
+<span>지게차 상차 전액 지원 · 순환자원 적격 확인증 발급 완료</span>
+</div>
+</div>
+<!-- 액션 버튼 그룹 -->
+<div class="flex items-center gap-2 pt-1">
+<button class="flex-1 h-12 bg-primary text-on-primary rounded-lg font-label-lg text-label-lg font-bold flex items-center justify-center gap-1.5 shadow-sm active:scale-[0.98] transition-transform" onclick="document.getElementById('orderSheet').scrollIntoView({behavior: 'smooth'})" type="button">
+<span class="material-symbols-outlined text-[18px]">local_shipping</span>
+<span>인수 발주 제안하기</span>
+</button>
+<button class="h-12 px-3.5 bg-surface-container text-secondary rounded-lg font-label-lg text-label-lg font-bold flex items-center justify-center gap-1 hover:bg-surface-container-high transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+<span>상세</span>
+</button>
+</div>
+</article>
+<!-- [추천 2위 딜 카드] -->
+<article class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-code text-[11px] font-bold">적합도 91% 2위</span>
+<span class="font-label-code text-label-code text-on-surface-variant">LOT-CW25-072</span>
+</div>
+<span class="font-label-code text-label-code text-secondary font-semibold">8.5 km</span>
+</div>
+<div>
+<div class="flex items-center justify-between">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">두산에너빌리티 창원2물류센터</h3>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-code text-[11px] font-bold">B등급 경미수리</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">수출용 중대형 목상자 (1200×1000×800mm)</p>
+</div>
+<div class="grid grid-cols-2 gap-2 bg-surface-container-low p-2.5 rounded-lg">
+<div>
+<span class="font-label-code text-[11px] text-on-surface-variant">공급 수량</span>
+<p class="font-headline-sm text-[16px] text-on-surface font-bold">120개 <span class="font-label-code text-[12px] font-normal text-on-surface-variant">(4.2 MT)</span></p>
+</div>
+<div>
+<span class="font-label-code text-[11px] text-on-surface-variant">제시 단가</span>
+<p class="font-headline-sm text-[16px] text-primary font-bold">1,800원 <span class="font-label-code text-[12px] font-normal text-on-surface-variant">/ 개</span></p>
+</div>
+</div>
+<div class="flex items-center justify-between px-1">
+<span class="font-label-code text-label-code text-tertiary font-bold">간이 수리 후 재사용 시 추정 순마진율 +45%</span>
+<button class="h-9 px-3 rounded-lg bg-surface-container text-primary hover:bg-surface-container-high font-label-md text-label-md font-bold transition-colors" type="button">
+          인수 조건 협의
+        </button>
+</div>
+</article>
+<!-- [추천 3위 딜 카드] -->
+<article class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface-variant font-label-code text-[11px] font-bold">가공용 매칭 3위</span>
+<span class="font-label-code text-label-code text-on-surface-variant">LOT-CW25-064</span>
+</div>
+<span class="font-label-code text-label-code text-secondary font-semibold">11.2 km</span>
+</div>
+<div>
+<div class="flex items-center justify-between">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">현대위아 3공장</h3>
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-label-code text-[11px]">우드칩·파쇄</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">소나무 파렛트 규격혼합 400개 (파쇄·펠릿용)</p>
+</div>
+<div class="flex items-center justify-between bg-surface-container-low p-2.5 rounded-lg">
+<div>
+<span class="font-label-code text-[11px] text-on-surface-variant">인수 제안 조건</span>
+<p class="font-label-lg text-label-lg font-bold text-on-surface">톤당 45,000원 <span class="font-body-sm text-body-sm font-normal text-on-surface-variant">(무상 수거 지원)</span></p>
+</div>
+<button class="h-9 px-3 rounded-lg bg-surface-container text-secondary font-label-md text-label-md font-bold hover:bg-surface-container-high transition-colors" type="button">
+          협의 요청
+        </button>
+</div>
+</article>
+</section>
+<!-- 4. 즉시 발주/인수 제안 카드 (바텀 프리뷰) -->
+<section class="bg-surface-container-lowest rounded-xl p-space-md shadow-md space-y-4" id="orderSheet">
+<div class="flex items-center justify-between pb-1">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-4 bg-primary rounded-full"></span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">직거래 발주·인수 제안 작성</h3>
+</div>
+<span class="px-2 py-0.5 rounded bg-primary/10 text-primary font-label-code text-[11px] font-bold">안심 거래 수수료 5%</span>
+</div>
+<!-- 선택된 대상 타겟 미니 뷰어 -->
+<div class="bg-surface-container-low rounded-lg p-3 flex items-center justify-between">
+<div>
+<span class="font-label-code text-[11px] text-on-surface-variant">선택 배출건</span>
+<p class="font-label-lg text-label-lg font-bold text-on-surface">(주)한국중공업 T11 파렛트</p>
+</div>
+<div class="text-right">
+<span class="font-label-code text-[11px] text-on-surface-variant">배출 요청가</span>
+<p class="font-label-code text-label-code font-bold text-secondary">2,500원/개</p>
+</div>
+</div>
+<!-- 입력 제어 필드 -->
+<div class="space-y-3">
+<!-- 수량 입력 -->
+<div>
+<div class="flex justify-between items-center mb-1">
+<label class="font-label-md text-label-md text-on-surface font-semibold">인수 희망 수량</label>
+<span class="font-label-code text-[11px] text-primary font-bold">최대 350개 일괄 가능</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="relative flex-1">
+<input class="w-full h-12 bg-surface-container-lowest rounded-lg px-3 font-metric-display text-metric-display text-on-surface focus:outline-none focus:bg-surface-container-low" id="qtyInput" max="350" min="50" type="number" value="350">
+<span class="absolute right-3 top-3.5 font-label-code text-label-code text-on-surface-variant">개 (EA)</span>
+</div>
+<button class="h-12 px-3 bg-surface-container rounded-lg font-label-code text-label-code font-bold text-secondary" onclick="document.getElementById('qtyInput').value=350; updateTotals();" type="button">전량</button>
+</div>
+</div>
+<!-- 제안 매입 단가 입력 -->
+<div>
+<div class="flex justify-between items-center mb-1">
+<label class="font-label-md text-label-md text-on-surface font-semibold">제안 매입 단가 (VAT 별도)</label>
+<span class="font-label-code text-[11px] text-on-surface-variant">희망 상한: 3,300원 이하</span>
+</div>
+<div class="relative">
+<input class="w-full h-12 bg-surface-container-lowest rounded-lg px-3 font-metric-display text-metric-display text-primary focus:outline-none focus:bg-surface-container-low" id="unitPriceInput" step="50" type="number" value="2600">
+<span class="absolute right-3 top-3.5 font-label-code text-label-code text-on-surface-variant">원 / 개당</span>
+</div>
+</div>
+<!-- 운송 방식 선택 라디오 -->
+<div class="space-y-1.5 pt-1">
+<label class="font-label-md text-label-md text-on-surface font-semibold">운송 배차 방식</label>
+<div class="grid grid-cols-2 gap-2">
+<label class="flex items-center gap-2 p-2.5 rounded-lg bg-primary/10 cursor-pointer">
+<input checked="" class="w-4 h-4 text-primary focus:ring-0" name="transitMethod" type="radio">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-bold text-on-surface">수요사 자체 배차</span>
+<span class="font-body-sm text-[11px] text-primary">물류비 8만원 세이브</span>
+</div>
+</label>
+<label class="flex items-center gap-2 p-2.5 rounded-lg bg-surface-container-low cursor-pointer">
+<input class="w-4 h-4 text-primary focus:ring-0" name="transitMethod" type="radio">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-bold text-on-surface">배출처 운송 협의</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">운임 별도 정산</span>
+</div>
+</label>
+</div>
+</div>
+</div>
+<!-- 예상 정산 및 탄소감축 성과 텔레메트리 바 -->
+<div class="bg-surface-container-high/70 rounded-lg p-3 space-y-2">
+<div class="flex justify-between items-center">
+<span class="font-label-md text-label-md text-on-surface-variant">총 제안 금액</span>
+<span class="font-metric-display text-[20px] font-bold text-on-surface" id="totalPriceDisplay">910,000 원</span>
+</div>
+<div class="flex items-center justify-between pt-1 text-primary">
+<div class="flex items-center gap-1 font-label-code text-label-code font-bold">
+<span class="material-symbols-outlined text-[16px]">eco</span>
+<span>예상 Scope 3 탄소 저감 기여도</span>
+</div>
+<span class="font-label-code text-label-code font-bold bg-primary-container text-on-primary px-2 py-0.5 rounded-full">-1.42 tCO₂e</span>
+</div>
+</div>
+<!-- 발주 제안 제출 메인 액션 버튼 -->
+<button class="w-full h-14 bg-primary text-on-primary rounded-xl font-label-lg text-label-lg font-bold flex items-center justify-center gap-2 shadow-md active:scale-[0.98] transition-all" id="submitProposalBtn" type="button"><span class="material-symbols-outlined text-[20px]">send</span>
+<span>안심 직거래 인수 제안서 전송 (수수료 5%)</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span></button>
+</section>
+<!-- 5. 신뢰 및 법적 보증 안심 배너 -->
+<section class="bg-surface-container-low rounded-xl p-space-md flex items-start gap-3">
+<div class="w-8 h-8 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[20px]">verified_user</span>
+</div>
+<div class="space-y-0.5">
+<h4 class="font-label-lg text-label-lg font-bold text-on-surface">WoodLoop 순환자원 법적 책임 보증</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+        전자계약 체결 즉시 환경부 <strong>올바로시스템(Allbaro)</strong>과 자동 연계되어 지정폐기물 및 사업장 폐기물 처리 신고 면제 절차가 실시간 확정됩니다.
+      </p>
+</div>
+</section>
+</div>
+<script>
+  function updateTotals() {
+    const qty = parseInt(document.getElementById('qtyInput').value, 10) || 0;
+    const price = parseInt(document.getElementById('unitPriceInput').value, 10) || 0;
+    const total = qty * price;
+    const display = document.getElementById('totalPriceDisplay');
+    if (display) {
+      display.textContent = total.toLocaleString('ko-KR') + ' 원';
+    }
+  }
+
+  document.getElementById('qtyInput')?.addEventListener('input', updateTotals);
+  document.getElementById('unitPriceInput')?.addEventListener('input', updateTotals);
+
+  document.getElementById('submitProposalBtn')?.addEventListener('click', function() {
+    const originalText = this.innerHTML;
+    this.disabled = true;
+    this.innerHTML = '<span class="material-symbols-outlined text-[20px] animate-spin">refresh</span><span>제안서 전자서명 및 전송 중...</span>';
+    setTimeout(() => {
+      this.classList.remove('bg-primary');
+      this.classList.add('bg-tertiary');
+      this.innerHTML = '<span class="material-symbols-outlined text-[20px]">check</span><span>(주)한국중공업에 인수 제안 완료!</span>';
+    }, 900);
+  });
+</script></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-2px_12px_rgba(0,0,0,0.05)]" data-active-classes="text-primary font-bold"><div class="flex justify-around items-center h-16 px-1"><a class="flex flex-col items-center justify-center flex-1 h-14 text-on-surface-variant hover:text-on-surface transition-all gap-0.5" data-path="waste-register" href="index.html"><span class="material-symbols-outlined text-[20px]">add_circle</span><span class="font-label-md text-[11px] leading-tight text-center">배출 등록</span></a><a class="flex flex-col items-center justify-center flex-1 h-14 text-on-surface-variant hover:text-on-surface transition-all gap-0.5" data-path="ai-matching" href="ai-matching.html"><span class="material-symbols-outlined text-[20px]">hub</span><span class="font-label-md text-[11px] leading-tight text-center">AI 매칭</span></a><a class="flex flex-col items-center justify-center flex-1 h-14 text-on-surface-variant hover:text-on-surface transition-all gap-0.5" data-path="demand-orders" href="#"><span class="material-symbols-outlined text-[20px]">inventory_2</span><span class="font-label-md text-[11px] leading-tight text-center">수요·발주</span></a><a class="flex flex-col items-center justify-center flex-1 h-14 text-on-surface-variant hover:text-on-surface transition-all gap-0.5" data-path="contracts-deals" href="contracts-deals.html"><span class="material-symbols-outlined text-[20px]">handshake</span><span class="font-label-md text-[11px] leading-tight text-center">계약·거래</span></a><a class="flex flex-col items-center justify-center flex-1 h-14 text-on-surface-variant hover:text-on-surface transition-all gap-0.5" data-path="esg-report" href="esg-report.html"><span class="material-symbols-outlined text-[20px]">eco</span><span class="font-label-md text-[11px] leading-tight text-center">ESG 성과</span></a></div></nav>
+
+</body></html>
